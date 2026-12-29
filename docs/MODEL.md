@@ -1,0 +1,4 @@
+# Symbolic tone contract
+Four fixed 6×6 matrices consist of artificial grayscale bytes. Three palettes contain independent original dark/light encoded RGB triples. Pivot choices64/128/192 normalize to nearest supported value, inversion Boolean, study/palette allowlisted.
+Rational tone t=n/d: for v≤p, n=v,d=2p; otherwise n=255+v−2p,d=2(255−p). Inversion substitutes d−n. For channel endpoint a,b compute rounded (a*d+(b−a)*n)/d. Source byte bins0–63,64–127,128–191,192–255; mapped quartiles floor(4t), capped3. Low means source ≤pivot regardless of inversion.
+Independent oracle computes ratio and exact BigInt rational rounding. It verifies all72 curated settings, each36 sample and all256 byte inputs across palettes/pivots/inversion. Source/mapped histogram totals36. Each actual SVG rectangle uses x20+60*x,y20+60*y,width60 height60 and explicit encoded RGB fill. No real luminance, physical color reproduction, calibration or linear light claim.
