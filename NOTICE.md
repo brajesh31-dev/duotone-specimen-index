@@ -1,0 +1,2 @@
+# Original work and limits
+Duotone Specimen Index is fictional. Independent SVG graphics, original matrices, source and narrative were authored for this project. Official Framer Farveil listing informed broad editorial series hierarchy only; no source, exact layout, photographs, images, fonts or copy reproduced. No physical color reproduction, real clients, calibration, transactions, audio, license grant, release or package distribution.
