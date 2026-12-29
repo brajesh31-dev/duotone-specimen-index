@@ -1,0 +1,2 @@
+# Contributing
+Keep the work a symbolic fixed-byte color model. Do not add real photography, user image upload, copied assets or actual color calibration/physical reproduction claims. Model changes require updates to the independent exact rational oracle and actual SVG/color histogram fixture. Preserve native controls and text receipts. Run model and browser tests before proposing changes. No release/license authority implied.
