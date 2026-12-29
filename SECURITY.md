@@ -1,0 +1,2 @@
+# Security
+Only allowlisted study and palette keys, bounded pivot and Boolean inversion enter the synthetic model. SVGs use namespace DOM creation and internally derived numeric attributes/colors; text uses textContent. No image upload, credentials, personal information, account, persistence or external runtime requests. Report reproducible concerns via repository security reporting if available or a minimal issue without secrets, including commit/browser/synthetic settings. Pinned tools and scoped deployment permissions used. No exhaustive security guarantee.
